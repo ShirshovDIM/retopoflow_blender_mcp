@@ -1,0 +1,5 @@
+2025-12-04 01:36:18,666 - BlenderMCPServer - INFO - BlenderMCP server starting up
+2025-12-04 01:36:20,699 - BlenderMCPServer - ERROR - Failed to connect to Blender: [WinError 10061] No connection could be made because the target machine actively refused it
+2025-12-04 01:36:20,701 - BlenderMCPServer - ERROR - Failed to connect to Blender
+2025-12-04 01:36:20,702 - BlenderMCPServer - WARNING - Could not connect to Blender on startup: Could not connect to Blender. Make sure the Blender addon is running.
+2025-12-04 01:36:20,703 - BlenderMCPServer - WARNING - Make sure the Blender addon is running before using Blender resources or tools

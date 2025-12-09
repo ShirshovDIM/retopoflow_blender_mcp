@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# No tech folders
+patch_notes/
+assets/
+.claude/
+
+# Additional files
+uv.lock
+
+# Windows reserved device names (cannot be deleted)
+nul
